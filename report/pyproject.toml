@@ -1,0 +1,9 @@
+[project]
+name = "galah-report"
+version = "0.1.0"
+description = "Presents galah's JSON output as a Markdown attack-surface report (presentation only)."
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["."]

@@ -1,0 +1,5 @@
+/galah
+/bin/
+*.out
+__pycache__/
+*.pyc
